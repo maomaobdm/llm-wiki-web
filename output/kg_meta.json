@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "mode": "local-rule-extraction",
+  "generatedAt": "2026-08-23T11:15:40.880Z",
+  "extractedBy": "llmwiki/graph:extract",
+  "sourceManifest": "content/wiki/manifest.json",
+  "sourceManifestCompiledAt": "2026-08-23T11:15:40.875Z"
+}
